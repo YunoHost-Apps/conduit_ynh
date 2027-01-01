@@ -7,7 +7,7 @@ name = "Conduit"
 description.en = "Simple, fast and reliable chat server powered by Matrix"
 description.fr = "Serveur de chat simple, rapide et fiable alimenté par Matrix"
 
-version = "0.10.17~ynh1"
+version = "0.10.18~ynh1"
 
 maintainers = []
 
@@ -62,8 +62,8 @@ ram.runtime = "50M"
 
         [resources.sources.main]
         prefetch = false
-        url = "https://gitlab.com/famedly/conduit/-/archive/v0.10.17/conduit-v0.10.17.tar.bz2"
-        sha256 = "f68fd0d86f2f93a22836b8993fc3491bce3f51434f59d0e50507dd20f39b6e11"
+        url = "https://gitlab.com/famedly/conduit/-/archive/v0.10.18/conduit-v0.10.18.tar.bz2"
+        sha256 = "340f750f16b584e5b198563017fb5355ec4f09f98d4ab805a18aacd7af45e609"
         autoupdate.strategy = "latest_gitlab_release"
 
         [resources.sources.binaries]
